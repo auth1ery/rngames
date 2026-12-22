@@ -22,5 +22,13 @@
     "author": "Wojtek",
     "tags": ["rng", "clicker", "archived"],
     "openSource": false
+  },
+  {
+    "name": "Wonderlings",
+    "url": "https://i18n.koudaiclick.com/",
+    "description": "Hunt rare encounters among 752 pixel creatures. Aim a throw, keep your starters when you fuse them, and build a six-member party that fights offline. Delve into 18 dungeons and climb the Tower. Free playtest, no ads or purchases. Progress resets at launch. Some art is AI-assisted and refined by hand.",
+    "author": "Ryeblablabla",
+    "tags": ["incremental"],
+    "openSource": false
   }
 ]
